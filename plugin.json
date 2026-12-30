@@ -1,0 +1,22 @@
+{
+  "name": "seedesktop",
+  "displayName": "SeeDesktop",
+  "version": "1.0.1",
+  "description": "Diagnose and repair your own Windows computers remotely with SeeDesktop, only on computers where you enabled AI access.",
+  "author": {
+    "name": "SeeDesktop (Top PC)",
+    "url": "https://seedesktop.com"
+  },
+  "homepage": "https://seedesktop.com",
+  "repository": "https://github.com/seedesktop/seedesktop-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "seedesktop",
+    "remote support",
+    "remote desktop",
+    "it support",
+    "windows",
+    "diagnostics",
+    "computer repair"
+  ]
+}
